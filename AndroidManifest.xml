@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="dev.caicai.openalive.hyperos"
+    android:versionCode="19"
+    android:versionName="2.8-hyperos-aod">
+    <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="35"/>
+    <application
+        android:label="OpenAlive 澎湃息屏桥"
+        android:allowBackup="false"
+        android:supportsRtl="true">
+        <meta-data android:name="xposedmodule" android:value="true"/>
+        <meta-data android:name="xposedminversion" android:value="82"/>
+        <meta-data android:name="xposeddescription"
+            android:value="v2.8动画优化版：息屏桥接+关屏瞬间同步藏官方时钟/右上角电量+连贯动画；锁屏/息屏通知原生，无堆叠。LSPosed作用域须同时勾选系统界面+息屏显示，更新后重启"/>
+        <meta-data android:name="xposedscope" android:resource="@array/xposed_scope"/>
+        <activity android:name=".MainActivity" android:exported="true"
+            android:label="OpenAlive 澎湃息屏桥">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
